@@ -14,7 +14,7 @@
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-16T01:50:29.880157+00:00_
+_Generated: 2026-12-16T16:38:41.795749+00:00_
 
 ### Software Engineering Practice Lead
 
