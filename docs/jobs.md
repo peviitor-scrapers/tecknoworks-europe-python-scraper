@@ -10,11 +10,11 @@
 | Location | JUD. HUNEDOARA, MUN. DEVA, STR. AUREL VLAICU, NR.57 |
 | Website | [https://tecknoworks.com](https://tecknoworks.com) |
 | Careers | [https://apply.workable.com/tecknoworks/](https://apply.workable.com/tecknoworks/) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-17T12:16:06.155934+00:00_
+_Generated: 2026-12-18T11:55:06.588266+00:00_
 
 ### Software Engineering Practice Lead
 
